@@ -9,3 +9,6 @@ label { font-weight: 600; margin-top: 8px; }
 input { min-height: 48px; border: 1px solid #8a8c8f; border-radius: 4px; padding: 0 12px; font-size: 16px; background: #fff; }
 button { margin-top: 16px; min-height: 48px; border: 0; border-radius: 4px; background: #16181b; color: #fbfbf9; font-weight: 700; font-size: 16px; cursor: pointer; }
 .error { color: #b3261e; font-weight: 600; margin: 8px 0 0; }
+.codigo { margin: 28px 0 6px; font-weight: 700; color: #b3261e; font-size: 18px; }
+.texto { font-size: 17px; line-height: 1.45; margin: 0 0 24px; }
+.volver { display: inline-block; min-height: 48px; line-height: 46px; padding: 0 20px; border: 1px solid #16181b; border-radius: 4px; color: #16181b; text-decoration: none; font-weight: 700; }
